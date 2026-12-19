@@ -1,0 +1,780 @@
+{
+ "date": "2026-12-13",
+ "masthead": "The Tri-State Morning Edition",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Front page",
+   "image": "page-1.png"
+  },
+  {
+   "n": 2,
+   "title": "Senate passes bill",
+   "image": "page-2.png"
+  },
+  {
+   "n": 3,
+   "title": "Senate passes bill",
+   "image": "page-3.png"
+  },
+  {
+   "n": 4,
+   "title": "Senate passes bill",
+   "image": "page-4.png"
+  },
+  {
+   "n": 5,
+   "title": "Senate passes bill",
+   "image": "page-5.png"
+  },
+  {
+   "n": 6,
+   "title": "Senate passes bill",
+   "image": "page-6.png"
+  },
+  {
+   "n": 7,
+   "title": "Senate passes bill",
+   "image": "page-7.png"
+  },
+  {
+   "n": 8,
+   "title": "Serbia mourns",
+   "image": "page-8.png"
+  },
+  {
+   "n": 9,
+   "title": "Serbia mourns",
+   "image": "page-9.png"
+  },
+  {
+   "n": 10,
+   "title": "Nation and world",
+   "image": "page-10.png"
+  },
+  {
+   "n": 11,
+   "title": "Belgian prime minister quits",
+   "image": "page-11.png"
+  },
+  {
+   "n": 12,
+   "title": "Belgian prime minister quits",
+   "image": "page-12.png"
+  },
+  {
+   "n": 13,
+   "title": "Belgian prime minister quits",
+   "image": "page-13.png"
+  },
+  {
+   "n": 14,
+   "title": "Posey County",
+   "image": "page-14.png"
+  },
+  {
+   "n": 15,
+   "title": "Historical marker",
+   "image": "page-15.png"
+  },
+  {
+   "n": 16,
+   "title": "Farm and weather",
+   "image": "page-16.png"
+  },
+  {
+   "n": 17,
+   "title": "Sports",
+   "image": "page-17.png"
+  },
+  {
+   "n": 18,
+   "title": "History",
+   "image": "page-18.png"
+  },
+  {
+   "n": 19,
+   "title": "History trivia",
+   "image": "page-19.png",
+   "answer_image": "page-19-answer.png"
+  },
+  {
+   "n": 20,
+   "title": "Picture from the past",
+   "image": "page-20.png"
+  },
+  {
+   "n": 21,
+   "title": "Front page from the past",
+   "image": "page-21.png"
+  },
+  {
+   "n": 22,
+   "title": "Old times and the outdoors",
+   "image": "page-22.png"
+  },
+  {
+   "n": 23,
+   "title": "Bird of the week",
+   "image": "page-23.png"
+  },
+  {
+   "n": 24,
+   "title": "Newsreel of the week",
+   "image": "page-24.png",
+   "media": {
+    "url": "https://archive.org/download/TheMemphisBelleAStoryofaFlyingFortress/Memphis.BelleTheA.Story.Of.A.Flying.Fortress.1944.mp4",
+    "kind": "video",
+    "title": "The Memphis Belle",
+    "minutes": 42
+   }
+  },
+  {
+   "n": 25,
+   "title": "Radio hour",
+   "image": "page-25.png",
+   "media": {
+    "url": "https://archive.org/download/AddressOfAdmiralChesterWNimitz/Address%20of%20Admiral%20Chester%20W%20Nimitz%2C%2005-30-1945.mp3",
+    "kind": "audio",
+    "title": "Admiral Nimitz speaks",
+    "minutes": 6
+   }
+  },
+  {
+   "n": 26,
+   "title": "Saturday matinee",
+   "image": "page-26.png",
+   "media": {
+    "url": "https://archive.org/download/abraham_lincoln/abraham_lincoln.mp4",
+    "kind": "video",
+    "title": "Abraham Lincoln",
+    "minutes": 85
+   }
+  },
+  {
+   "n": 27,
+   "title": "Funnies",
+   "image": "page-27.png"
+  },
+  {
+   "n": 28,
+   "title": "Funnies",
+   "image": "page-28.png"
+  },
+  {
+   "n": 29,
+   "title": "Funnies",
+   "image": "page-29.png"
+  },
+  {
+   "n": 30,
+   "title": "Funnies",
+   "image": "page-30.png"
+  }
+ ],
+ "pdf": "edition.pdf",
+ "failed_sources": [
+  "pbs"
+ ],
+ "summaries": "written",
+ "writing": "written, 2 dropped by the guard",
+ "articles": [
+  {
+   "headline": "Senate passes bill to avert shutdown",
+   "words": 1006,
+   "note": ""
+  },
+  {
+   "headline": "Serbia mourns factory blast; 11 dead",
+   "words": 356,
+   "note": "356 words: the one page that could be read in full holds about 339 words; 2 other pages could not be read; 1 of 22 sentences were cut in the checks; a second pass found nothing more in the sources to add"
+  },
+  {
+   "headline": "Belgian prime minister quits",
+   "words": 603,
+   "note": "603 words: the 3 pages that could be read in full hold about 930 words between them; 1 other page could not be read; 13 of 43 sentences were cut in the checks; a second pass over the sources added 14 sentences"
+  }
+ ],
+ "measurements": {
+  "page-1.png": {
+   "flow": null,
+   "h1": "98px",
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-2.png": {
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-3.png": {
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-4.png": {
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-5.png": {
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-6.png": {
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-7.png": {
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-8.png": {
+   "flow": [
+    2,
+    2
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-9.png": {
+   "flow": [
+    2,
+    2
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-10.png": {
+   "flow": null,
+   "h1": "98px",
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-11.png": {
+   "flow": [
+    3,
+    3
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-12.png": {
+   "flow": [
+    3,
+    3
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-13.png": {
+   "flow": [
+    3,
+    3
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-14.png": {
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-15.png": {
+   "flow": null,
+   "h1": null,
+   "p": "60px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Historical marker",
+     "60px"
+    ]
+   ],
+   "alert": null
+  },
+  "page-16.png": {
+   "flow": null,
+   "h1": null,
+   "p": null,
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-17.png": {
+   "flow": null,
+   "h1": null,
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-18.png": {
+   "flow": null,
+   "h1": null,
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-19.png": {
+   "flow": null,
+   "h1": "94px",
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Yesterday's answer",
+     "46px"
+    ]
+   ],
+   "alert": null
+  },
+  "page-19-answer.png": {
+   "flow": null,
+   "h1": "104px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-20.png": {
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    1880,
+    864
+   ],
+   "boxes": [],
+   "alert": null
+  },
+  "page-21.png": {
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    1880,
+    864
+   ],
+   "boxes": [],
+   "alert": null
+  },
+  "page-22.png": {
+   "flow": null,
+   "h1": null,
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 1,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 1,
+   "picture": null,
+   "boxes": [
+    [
+     "Health",
+     "44px"
+    ]
+   ],
+   "alert": null
+  },
+  "page-23.png": {
+   "flow": null,
+   "h1": "80px",
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    748,
+    252
+   ],
+   "boxes": [
+    [
+     "Tonight's sky",
+     "44px"
+    ]
+   ],
+   "alert": null
+  },
+  "page-24.png": {
+   "flow": null,
+   "h1": "70px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-25.png": {
+   "flow": null,
+   "h1": "70px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-26.png": {
+   "flow": null,
+   "h1": "70px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-27.png": {
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-28.png": {
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-29.png": {
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-30.png": {
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  }
+ },
+ "layout_warnings": [
+  "page-22.png: 1 text block(s) shortened to fit (they end with ...)"
+ ],
+ "special_edition": null,
+ "weather_alerts": [],
+ "extras": {}
+}
