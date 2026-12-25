@@ -1,0 +1,1304 @@
+{
+ "date": "2026-12-25",
+ "masthead": "The Tri-State Morning Edition",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Front page",
+   "image": "page-1-212938.png",
+   "stories": [
+    {
+     "title": "Christmas truce largely holds in Ukraine",
+     "place": [
+      84,
+      304,
+      1127,
+      703
+     ],
+     "first": 9,
+     "last": 14
+    },
+    {
+     "title": "Christmas Eve storm snarls holiday travel",
+     "place": [
+      1263,
+      304,
+      573,
+      703
+     ],
+     "first": 15,
+     "last": 20
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Christmas Day",
+   "image": "page-2-212938.png"
+  },
+  {
+   "n": 3,
+   "title": "Christmas Day (picture)",
+   "image": "page-3-212938.png"
+  },
+  {
+   "n": 4,
+   "title": "Christmas Day",
+   "image": "page-4-212938.png"
+  },
+  {
+   "n": 5,
+   "title": "Christmas Day",
+   "image": "page-5-212938.png"
+  },
+  {
+   "n": 6,
+   "title": "Christmas Day",
+   "image": "page-6-212938.png"
+  },
+  {
+   "n": 7,
+   "title": "Christmas Day (picture)",
+   "image": "page-7-212938.png"
+  },
+  {
+   "n": 8,
+   "title": "Christmas Day",
+   "image": "page-8-212938.png"
+  },
+  {
+   "n": 9,
+   "title": "Truce largely holds",
+   "image": "page-9-212938.png"
+  },
+  {
+   "n": 10,
+   "title": "Truce largely holds",
+   "image": "page-10-212938.png"
+  },
+  {
+   "n": 11,
+   "title": "Truce largely holds",
+   "image": "page-11-212938.png"
+  },
+  {
+   "n": 12,
+   "title": "Truce largely holds",
+   "image": "page-12-212938.png"
+  },
+  {
+   "n": 13,
+   "title": "Truce largely holds",
+   "image": "page-13-212938.png"
+  },
+  {
+   "n": 14,
+   "title": "Truce largely holds",
+   "image": "page-14-212938.png"
+  },
+  {
+   "n": 15,
+   "title": "Storm snarls travel",
+   "image": "page-15-212938.png"
+  },
+  {
+   "n": 16,
+   "title": "Storm snarls travel",
+   "image": "page-16-212938.png"
+  },
+  {
+   "n": 17,
+   "title": "Storm snarls travel",
+   "image": "page-17-212938.png"
+  },
+  {
+   "n": 18,
+   "title": "Storm snarls travel",
+   "image": "page-18-212938.png"
+  },
+  {
+   "n": 19,
+   "title": "Storm snarls travel",
+   "image": "page-19-212938.png"
+  },
+  {
+   "n": 20,
+   "title": "Storm snarls travel",
+   "image": "page-20-212938.png"
+  },
+  {
+   "n": 21,
+   "title": "Nation and world",
+   "image": "page-21-212938.png",
+   "stories": [
+    {
+     "title": "U.S. and China extend trade truce to July",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 22,
+     "last": 27
+    },
+    {
+     "title": "Stuck connector snags spacewalk",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 28,
+     "last": 32
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Trade truce extended",
+   "image": "page-22-212938.png"
+  },
+  {
+   "n": 23,
+   "title": "Trade truce extended",
+   "image": "page-23-212938.png"
+  },
+  {
+   "n": 24,
+   "title": "Trade truce extended",
+   "image": "page-24-212938.png"
+  },
+  {
+   "n": 25,
+   "title": "Trade truce extended",
+   "image": "page-25-212938.png"
+  },
+  {
+   "n": 26,
+   "title": "Trade truce extended",
+   "image": "page-26-212938.png"
+  },
+  {
+   "n": 27,
+   "title": "Trade truce extended",
+   "image": "page-27-212938.png"
+  },
+  {
+   "n": 28,
+   "title": "Spacewalk snag",
+   "image": "page-28-212938.png"
+  },
+  {
+   "n": 29,
+   "title": "Spacewalk snag",
+   "image": "page-29-212938.png"
+  },
+  {
+   "n": 30,
+   "title": "Spacewalk snag",
+   "image": "page-30-212938.png"
+  },
+  {
+   "n": 31,
+   "title": "Spacewalk snag",
+   "image": "page-31-212938.png"
+  },
+  {
+   "n": 32,
+   "title": "Spacewalk snag",
+   "image": "page-32-212938.png"
+  },
+  {
+   "n": 33,
+   "title": "Posey County",
+   "image": "page-33-212938.png"
+  },
+  {
+   "n": 34,
+   "title": "Farm and weather",
+   "image": "page-34-212938.png"
+  },
+  {
+   "n": 35,
+   "title": "Sports",
+   "image": "page-35-212938.png"
+  },
+  {
+   "n": 36,
+   "title": "History",
+   "image": "page-36-212938.png"
+  },
+  {
+   "n": 37,
+   "title": "History trivia",
+   "image": "page-37-212938.png",
+   "answer_image": "page-37-answer-212938.png"
+  },
+  {
+   "n": 38,
+   "title": "Front page from the past",
+   "image": "page-38-212938.png"
+  },
+  {
+   "n": 39,
+   "title": "Old times and the outdoors",
+   "image": "page-39-212938.png"
+  },
+  {
+   "n": 40,
+   "title": "Letter from the front",
+   "image": "page-40-212938.png"
+  },
+  {
+   "n": 41,
+   "title": "Bird of the week",
+   "image": "page-41-212938.png"
+  },
+  {
+   "n": 42,
+   "title": "Newsreel of the week",
+   "image": "page-42-212938.png",
+   "media": {
+    "url": "https://archive.org/download/wwf_prelude_to_war/prelude_to_war_512kb.mp4",
+    "kind": "video",
+    "title": "Why We Fight: Prelude to War",
+    "minutes": 52
+   }
+  },
+  {
+   "n": 43,
+   "title": "Radio hour",
+   "image": "page-43-212938.png",
+   "media": {
+    "url": "https://archive.org/download/GeneralAnthonyCMcAuliffe/General%20Anthony%20C%20McAuliffe%20Recounting%20the%20German%20Demand%20to%20Surrender%20Bastogne%2012%3A29%3A1944.mp3",
+    "kind": "audio",
+    "title": "McAuliffe on Bastogne",
+    "minutes": 3
+   }
+  },
+  {
+   "n": 44,
+   "title": "Funnies",
+   "image": "page-44-212938.png"
+  },
+  {
+   "n": 45,
+   "title": "Funnies",
+   "image": "page-45-212938.png"
+  },
+  {
+   "n": 46,
+   "title": "Funnies",
+   "image": "page-46-212938.png"
+  },
+  {
+   "n": 47,
+   "title": "Funnies",
+   "image": "page-47-212938.png"
+  }
+ ],
+ "pdf": "edition.pdf",
+ "failed_sources": [
+  "pbs"
+ ],
+ "summaries": "written",
+ "writing": "reused, 2 dropped by the guard",
+ "articles": [
+  {
+   "headline": "Christmas truce largely holds in Ukraine",
+   "words": 938,
+   "note": ""
+  },
+  {
+   "headline": "Christmas Eve storm snarls holiday travel",
+   "words": 922,
+   "note": ""
+  },
+  {
+   "headline": "U.S. and China extend trade truce to July",
+   "words": 954,
+   "note": ""
+  },
+  {
+   "headline": "Stuck connector snags spacewalk",
+   "words": 755,
+   "note": "755 words: the one page that could be read in full holds about 1116 words; 4 other pages could not be read; 14 of 64 sentences were cut in the checks; a second pass over the sources added 11 sentences"
+  }
+ ],
+ "measurements": {
+  "page-1.png": {
+   "stories": {
+    "front0": [
+     84,
+     304,
+     1127,
+     703
+    ],
+    "front1": [
+     1263,
+     304,
+     573,
+     703
+    ]
+   },
+   "flow": null,
+   "h1": "94px",
+   "p": "42px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 2,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-2.png": {
+   "stories": {},
+   "flow": null,
+   "h1": "76px",
+   "p": "46px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-3.png": {
+   "stories": {},
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    1880,
+    864
+   ],
+   "boxes": [],
+   "alert": null
+  },
+  "page-4.png": {
+   "stories": {},
+   "flow": null,
+   "h1": "82px",
+   "p": "52px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-5.png": {
+   "stories": {},
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-6.png": {
+   "stories": {},
+   "flow": null,
+   "h1": "80px",
+   "p": "50px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-7.png": {
+   "stories": {},
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    1880,
+    864
+   ],
+   "boxes": [],
+   "alert": null
+  },
+  "page-8.png": {
+   "stories": {},
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-9.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-10.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-11.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-12.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-13.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-14.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-15.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-16.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-17.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-18.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-19.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-20.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-21.png": {
+   "stories": {
+    "nation0": [
+     84,
+     170,
+     841,
+     837
+    ],
+    "nation1": [
+     1031,
+     170,
+     805,
+     837
+    ]
+   },
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-22.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-23.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-24.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-25.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-26.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-27.png": {
+   "stories": {},
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-28.png": {
+   "stories": {},
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-29.png": {
+   "stories": {},
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-30.png": {
+   "stories": {},
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-31.png": {
+   "stories": {},
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-32.png": {
+   "stories": {},
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-33.png": {
+   "stories": {},
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Historical marker",
+     "44px"
+    ]
+   ],
+   "alert": null
+  },
+  "page-34.png": {
+   "stories": {},
+   "flow": null,
+   "h1": null,
+   "p": null,
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-35.png": {
+   "stories": {},
+   "flow": null,
+   "h1": "84px",
+   "p": "72px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-36.png": {
+   "stories": {},
+   "flow": null,
+   "h1": null,
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-37.png": {
+   "stories": {},
+   "flow": null,
+   "h1": "90px",
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-37-answer.png": {
+   "stories": {},
+   "flow": null,
+   "h1": "76px",
+   "p": "40px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-38.png": {
+   "stories": {},
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    1880,
+    864
+   ],
+   "boxes": [],
+   "alert": null
+  },
+  "page-39.png": {
+   "stories": {},
+   "flow": null,
+   "h1": null,
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Health",
+     "44px"
+    ]
+   ],
+   "alert": null
+  },
+  "page-40.png": {
+   "stories": {},
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-41.png": {
+   "stories": {},
+   "flow": null,
+   "h1": "82px",
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    748,
+    350
+   ],
+   "boxes": [
+    [
+     "Tonight's sky",
+     "44px"
+    ]
+   ],
+   "alert": null
+  },
+  "page-42.png": {
+   "stories": {},
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-43.png": {
+   "stories": {},
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-44.png": {
+   "stories": {},
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-45.png": {
+   "stories": {},
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-46.png": {
+   "stories": {},
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-47.png": {
+   "stories": {},
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  }
+ },
+ "layout_warnings": [],
+ "special_edition": {
+  "date": "2026-12-25",
+  "name": "Christmas Day",
+  "pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "weather_alerts": [],
+ "extras": {}
+}

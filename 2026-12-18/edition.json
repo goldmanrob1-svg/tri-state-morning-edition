@@ -1,0 +1,518 @@
+{
+ "date": "2026-12-18",
+ "masthead": "The Tri-State Morning Edition",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Front page",
+   "image": "page-1.png"
+  },
+  {
+   "n": 2,
+   "title": "Nation and world",
+   "image": "page-2.png"
+  },
+  {
+   "n": 3,
+   "title": "Posey County",
+   "image": "page-3.png"
+  },
+  {
+   "n": 4,
+   "title": "Historical marker",
+   "image": "page-4.png"
+  },
+  {
+   "n": 5,
+   "title": "Farm and weather",
+   "image": "page-5.png"
+  },
+  {
+   "n": 6,
+   "title": "Sports",
+   "image": "page-6.png"
+  },
+  {
+   "n": 7,
+   "title": "History",
+   "image": "page-7.png"
+  },
+  {
+   "n": 8,
+   "title": "History trivia",
+   "image": "page-8.png",
+   "answer_image": "page-8-answer.png"
+  },
+  {
+   "n": 9,
+   "title": "Picture from the past",
+   "image": "page-9.png"
+  },
+  {
+   "n": 10,
+   "title": "Front page from the past",
+   "image": "page-10.png"
+  },
+  {
+   "n": 11,
+   "title": "Old times and the outdoors",
+   "image": "page-11.png"
+  },
+  {
+   "n": 12,
+   "title": "Letter from the front",
+   "image": "page-12.png"
+  },
+  {
+   "n": 13,
+   "title": "Bird of the week",
+   "image": "page-13.png"
+  },
+  {
+   "n": 14,
+   "title": "Newsreel of the week",
+   "image": "page-14.png",
+   "media": {
+    "url": "https://archive.org/download/wwf_war_comes_to_america/war_comes_to_america_512kb.mp4",
+    "kind": "video",
+    "title": "Why We Fight: War Comes to America",
+    "minutes": 65
+   }
+  },
+  {
+   "n": 15,
+   "title": "Radio hour",
+   "image": "page-15.png",
+   "media": {
+    "url": "https://archive.org/download/FDRDayOfInfamySpeech/President%20Franklin%20Roosevelt%2527s%20%22Day%20of%20Infamy%22%20Speech%2C%2012%3A08%3A1941.mp3",
+    "kind": "audio",
+    "title": "Roosevelt's “Day of Infamy” address",
+    "minutes": 11
+   }
+  },
+  {
+   "n": 16,
+   "title": "Funnies",
+   "image": "page-16.png"
+  },
+  {
+   "n": 17,
+   "title": "Funnies",
+   "image": "page-17.png"
+  },
+  {
+   "n": 18,
+   "title": "Funnies",
+   "image": "page-18.png"
+  },
+  {
+   "n": 19,
+   "title": "Funnies",
+   "image": "page-19.png"
+  },
+  {
+   "n": 20,
+   "title": "Funnies",
+   "image": "page-20.png"
+  }
+ ],
+ "pdf": "edition.pdf",
+ "failed_sources": [
+  "pbs",
+  "year1861"
+ ],
+ "summaries": "written",
+ "writing": "written, 4 dropped by the guard",
+ "articles": [],
+ "measurements": {
+  "page-1.png": {
+   "flow": null,
+   "h1": "98px",
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-2.png": {
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-3.png": {
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-4.png": {
+   "flow": null,
+   "h1": null,
+   "p": "60px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Historical marker",
+     "60px"
+    ]
+   ],
+   "alert": null
+  },
+  "page-5.png": {
+   "flow": null,
+   "h1": null,
+   "p": null,
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-6.png": {
+   "flow": null,
+   "h1": null,
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-7.png": {
+   "flow": null,
+   "h1": "84px",
+   "p": "72px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-8.png": {
+   "flow": null,
+   "h1": "104px",
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Yesterday's answer",
+     "56px"
+    ]
+   ],
+   "alert": null
+  },
+  "page-8-answer.png": {
+   "flow": null,
+   "h1": "104px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-9.png": {
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    1880,
+    864
+   ],
+   "boxes": [],
+   "alert": null
+  },
+  "page-10.png": {
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    1880,
+    864
+   ],
+   "boxes": [],
+   "alert": null
+  },
+  "page-11.png": {
+   "flow": null,
+   "h1": null,
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Health",
+     "44px"
+    ]
+   ],
+   "alert": null
+  },
+  "page-12.png": {
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-13.png": {
+   "flow": null,
+   "h1": "80px",
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    748,
+    350
+   ],
+   "boxes": [
+    [
+     "Tonight's sky",
+     "44px"
+    ]
+   ],
+   "alert": null
+  },
+  "page-14.png": {
+   "flow": null,
+   "h1": "68px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-15.png": {
+   "flow": null,
+   "h1": "68px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-16.png": {
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-17.png": {
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-18.png": {
+   "flow": null,
+   "h1": null,
+   "p": null,
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-19.png": {
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  },
+  "page-20.png": {
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null
+  }
+ },
+ "layout_warnings": [
+  "layout failed (RuntimeError: the full articles did not come out whole: page-1.png: text does not fit (text)); made with the short stories only"
+ ],
+ "special_edition": null,
+ "weather_alerts": [],
+ "extras": {}
+}
