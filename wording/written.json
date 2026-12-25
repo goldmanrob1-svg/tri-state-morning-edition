@@ -1,0 +1,146 @@
+{
+ "front": [
+  {
+   "headline": "Christmas truce mostly holds",
+   "body": "Russia and Ukraine accuse each other of breaking their two-day holiday ceasefire, but leaders of both nations say it is largely holding. Ukraine and its allies want it extended.",
+   "source": "NPR; BBC News",
+   "from": [
+    "npr_news:2",
+    "bbc_world:0"
+   ]
+  },
+  {
+   "headline": "Storm snarls holiday travel",
+   "body": "A strong winter storm hit the East Coast on Christmas Eve, delaying thousands of flights. Flood warnings covered shoreline areas of the United States and Canada, including parts of Connecticut.",
+   "source": "NPR; BBC News",
+   "from": [
+    "npr_news:3",
+    "bbc_world:2"
+   ]
+  }
+ ],
+ "nation": [
+  {
+   "headline": "US and China extend truce",
+   "body": "The United States and China are keeping their trade truce going for six more months. President Trump is also weighing tighter limits on computer chips, an idea China has criticized.",
+   "source": "BBC News",
+   "from": [
+    "bbc_us:2"
+   ]
+  },
+  {
+   "headline": "Snag slows spacewalk",
+   "body": "Two astronauts went outside the International Space Station on Christmas Eve for an urgent repair. A stubborn connector kept them from unhooking one of four lines on a failing cooling pump.",
+   "source": "BBC News",
+   "from": [
+    "bbc_us:3"
+   ]
+  }
+ ],
+ "spare": [
+  {
+   "headline": "Canadians seek more cash",
+   "body": "Canada's government advised people to keep cash handy in case a computer attack or outage disrupts online banking. Demand then jumped, and some residents reported trouble withdrawing money.",
+   "source": "BBC News",
+   "from": [
+    "bbc_world:4"
+   ]
+  },
+  {
+   "headline": "Clint Eastwood dies at 96",
+   "body": "Hollywood is honoring the actor and director, with Arnold Schwarzenegger among those paying tribute. Eastwood also spent two years as mayor of the small city of Carmel-by-the-Sea, California.",
+   "source": "BBC News",
+   "from": [
+    "bbc_us:5",
+    "bbc_us:4"
+   ]
+  },
+  {
+   "headline": "Women lose vaccine work",
+   "body": "The Taliban have ordered that only men may give polio vaccines, removing women from the job. Female workers have been welcomed into homes where a man might not be.",
+   "source": "NPR",
+   "from": [
+    "npr_news:6"
+   ]
+  },
+  {
+   "headline": "King seeks end to crisis",
+   "body": "Belgium's King Philippe used his Christmas speech to call for ending the country's political crisis. The prime minister has resigned, and the king faulted party interests for outweighing the public good.",
+   "source": "BBC News",
+   "from": [
+    "bbc_world:5"
+   ]
+  }
+ ],
+ "posey": [
+  {
+   "headline": "Students finish new home",
+   "body": "A house built by a Mount Vernon High School construction class is now for sale. Students joined real estate officials for a ribbon cutting and open house to mark its completion.",
+   "source": "Eyewitness News (WEHT/WTVW)",
+   "date": "2026-12-22",
+   "from": [
+    "posey:0"
+   ]
+  },
+  {
+   "headline": "31 felons get prison",
+   "body": "Federal prosecutors for southern Indiana say 31 felons who illegally had guns have been sentenced to prison. The cases were separate and part of a national effort against violent crime.",
+   "source": "Eyewitness News (WEHT/WTVW)",
+   "date": "2026-12-22",
+   "from": [
+    "posey:1"
+   ]
+  }
+ ],
+ "sports": [
+  {
+   "headline": "Raiders fall by one point",
+   "body": "The Raiders lost 31-30 to Denver, leaving their record at 5-9. They host Tennessee on Sunday. The St. Louis Cardinals added pitchers Frank Martinez and Jonathan Jimenez and third baseman Ben Cowles.",
+   "source": "ESPN; MLB",
+   "date": "2026-12-27",
+   "from": [
+    "raiders",
+    "cardinals"
+   ]
+  },
+  {
+   "headline": "Soccer team gets new coach",
+   "body": "Roberto Martinez will lead the United States men's national soccer team through the next World Cup. He previously coached the national teams of Portugal and Belgium, and takes over from Mauricio Pochettino.",
+   "source": "NPR",
+   "date": "2026-12-21",
+   "from": [
+    "npr_sports:3",
+    "npr_sports:4"
+   ]
+  }
+ ],
+ "history": [
+  {
+   "headline": "165 years ago this week",
+   "body": "President Abraham Lincoln signed Public Resolution 82 on December 21, 1861, making it law. It included a provision creating a Medal of Valor for the Navy.",
+   "source": "Wikipedia",
+   "from": [
+    "year1861"
+   ]
+  },
+  {
+   "headline": "On this day",
+   "body": "1868: President Andrew Johnson pardons all Confederate veterans without conditions. 1914: Soldiers on the Western Front mark Christmas with unofficial truces. 1941: Admiral Chester Nimitz reaches Pearl Harbor to take up Pacific Fleet command.",
+   "source": "Wikipedia",
+   "from": [
+    "onthisday"
+   ]
+  }
+ ],
+ "oldtimes": {
+  "headline": "This week in 1946",
+  "body": "On December 25, Soviet scientists in Moscow achieved their nation's first controlled, self-sustaining nuclear chain reaction. The same day, an assembly in Nanjing adopted a new constitution for the Republic of China.",
+  "source": "Wikipedia",
+  "from": [
+   "week1946"
+  ]
+ },
+ "picture": {
+  "caption": "Heaps of scrap iron and steel along U.S. Route 1 between Baltimore and Washington in August 1941, a source of badly needed material for national defense."
+ }
+}
