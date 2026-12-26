@@ -1,0 +1,24 @@
+{
+ "date": "2030-01-02",
+ "pages": [
+  {
+   "n": 1,
+   "title": "P",
+   "image": "page-1.png"
+  },
+  {
+   "n": 2,
+   "title": "P",
+   "image": "page-2.png"
+  },
+  {
+   "n": 3,
+   "title": "P",
+   "image": "page-3.png"
+  }
+ ],
+ "pdf": null,
+ "failed_sources": [],
+ "summaries": "written",
+ "back_issues": []
+}
