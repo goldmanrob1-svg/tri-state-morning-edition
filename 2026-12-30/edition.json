@@ -1,0 +1,849 @@
+{
+ "date": "2026-12-30",
+ "masthead": "The Tri-State Morning Edition",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Front page",
+   "image": "page-1-090201.png"
+  },
+  {
+   "n": 2,
+   "title": "Nation and world",
+   "image": "page-2-090201.png"
+  },
+  {
+   "n": 3,
+   "title": "Posey County",
+   "image": "page-3-090201.png"
+  },
+  {
+   "n": 4,
+   "title": "Posey County, continued",
+   "image": "page-4-090201.png"
+  },
+  {
+   "n": 5,
+   "title": "Farm and weather",
+   "image": "page-5-090201.png"
+  },
+  {
+   "n": 6,
+   "title": "Sports",
+   "image": "page-6-090201.png"
+  },
+  {
+   "n": 7,
+   "title": "History",
+   "image": "page-7-090201.png"
+  },
+  {
+   "n": 8,
+   "title": "Old times and the outdoors",
+   "image": "page-8-090201.png"
+  },
+  {
+   "n": 9,
+   "title": "Front page from the past",
+   "image": "page-9-090201.png",
+   "zoom": {
+    "image": "page-9-zoom-090201.jpg",
+    "place": [
+     674,
+     82,
+     572,
+     820
+    ],
+    "tag": [
+     1274,
+     782
+    ]
+   }
+  },
+  {
+   "n": 10,
+   "title": "Picture from the past",
+   "image": "page-10-090201.png",
+   "zoom": {
+    "image": "page-10-zoom-090201.jpg",
+    "place": [
+     547,
+     82,
+     826,
+     820
+    ],
+    "tag": [
+     1401,
+     782
+    ]
+   }
+  },
+  {
+   "n": 11,
+   "title": "Letter from the front",
+   "image": "page-11-090201.png"
+  },
+  {
+   "n": 12,
+   "title": "History trivia",
+   "image": "page-12-090201.png",
+   "answer_image": "page-12-answer-090201.png"
+  },
+  {
+   "n": 13,
+   "title": "Daily reflection",
+   "image": "page-13-090201.png"
+  },
+  {
+   "n": 14,
+   "title": "Bird of the week",
+   "image": "page-14-090201.png",
+   "zoom": {
+    "image": "page-14-zoom-090201.jpg",
+    "place": [
+     214,
+     170,
+     487,
+     350
+    ]
+   }
+  },
+  {
+   "n": 15,
+   "title": "Newsreel of the week",
+   "image": "page-15-090201.png",
+   "media": {
+    "url": "https://archive.org/download/the_battle_of_midway/the_battle_of_midway.mp4",
+    "kind": "video",
+    "title": "The Battle of Midway",
+    "minutes": 18
+   }
+  },
+  {
+   "n": 16,
+   "title": "Radio hour",
+   "image": "page-16-090201.png",
+   "media": {
+    "url": "https://archive.org/download/FranklinDRooseveltsPrayer/Franklin%20D.%20Roosevelt%2527s%20Prayer%20for%20the%20Success%20of%20the%20Normandy%20Invasion%20and%20for%20Eventual%20World%20Peace%2C%2006%3A06%3A1944.mp3",
+    "kind": "audio",
+    "title": "Roosevelt's D-Day prayer",
+    "minutes": 7
+   }
+  },
+  {
+   "n": 17,
+   "title": "Funnies",
+   "image": "page-17-090201.png",
+   "zoom": {
+    "image": "page-17-zoom-090201.png",
+    "place": [
+     84,
+     170,
+     659,
+     770
+    ],
+    "tag": [
+     771,
+     820
+    ]
+   }
+  },
+  {
+   "n": 18,
+   "title": "Funnies",
+   "image": "page-18-090201.png",
+   "zoom": {
+    "image": "page-18-zoom-090201.png",
+    "place": [
+     84,
+     170,
+     639,
+     770
+    ]
+   }
+  },
+  {
+   "n": 19,
+   "title": "Funnies",
+   "image": "page-19-090201.png",
+   "zoom": {
+    "image": "page-19-zoom-090201.png",
+    "place": [
+     84,
+     170,
+     669,
+     770
+    ]
+   }
+  },
+  {
+   "n": 20,
+   "title": "Funnies",
+   "image": "page-20-090201.png",
+   "zoom": {
+    "image": "page-20-zoom-090201.png",
+    "place": [
+     84,
+     170,
+     652,
+     770
+    ],
+    "tag": [
+     764,
+     820
+    ]
+   }
+  }
+ ],
+ "pdf": null,
+ "failed_sources": [
+  "pbs",
+  "year1861"
+ ],
+ "summaries": "headlines only",
+ "writing": "failed: headlines only",
+ "articles": [],
+ "measurements": {
+  "page-1.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "86px",
+   "p": "36px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "picture-front.jpg"
+   ]
+  },
+  "page-2.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "84px",
+   "p": null,
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-3.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "84px",
+   "p": null,
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-4.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Historical marker",
+     "54px"
+    ]
+   ],
+   "alert": null,
+   "pictures": []
+  },
+  "page-5.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": null,
+   "p": null,
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-6.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": null,
+   "p": null,
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-7.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "84px",
+   "p": "72px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-8.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": null,
+   "p": "92px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Health",
+     "78px"
+    ]
+   ],
+   "alert": null,
+   "pictures": []
+  },
+  "page-9.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     674,
+     82,
+     572,
+     820
+    ],
+    "tag": [
+     1274,
+     782
+    ],
+    "comic": false,
+    "images": [
+     {
+      "src": "file:///home/slomoe/projects/morning-edition/daily/2026-12-30/html/frontpage.jpg",
+      "size": [
+       1046,
+       1500
+      ],
+      "photo": false
+     }
+    ]
+   },
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    1752,
+    820
+   ],
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "frontpage.jpg"
+   ]
+  },
+  "page-10.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     547,
+     82,
+     826,
+     820
+    ],
+    "tag": [
+     1401,
+     782
+    ],
+    "comic": false,
+    "images": [
+     {
+      "src": "file:///home/slomoe/projects/morning-edition/daily/2026-12-30/html/picture.jpg",
+      "size": [
+       1089,
+       1080
+      ],
+      "photo": true
+     }
+    ]
+   },
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    1752,
+    820
+   ],
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "picture.jpg"
+   ]
+  },
+  "page-11.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-12.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "104px",
+   "p": "56px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Yesterday’s answer",
+     "56px"
+    ]
+   ],
+   "alert": null,
+   "pictures": []
+  },
+  "page-12-answer.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "60px",
+   "p": "80px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-13.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": null,
+   "p": "50px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-14.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     214,
+     170,
+     487,
+     350
+    ],
+    "tag": null,
+    "comic": false,
+    "images": [
+     {
+      "src": "file:///home/slomoe/projects/morning-edition/daily/2026-12-30/html/bird.jpg",
+      "size": [
+       1920,
+       1380
+      ],
+      "photo": false
+     }
+    ]
+   },
+   "flow": null,
+   "h1": "82px",
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    748,
+    350
+   ],
+   "boxes": [
+    [
+     "Tonight’s sky",
+     "44px"
+    ]
+   ],
+   "alert": null,
+   "pictures": [
+    "bird.jpg"
+   ]
+  },
+  "page-15.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-16.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-17.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     84,
+     170,
+     659,
+     770
+    ],
+    "tag": [
+     771,
+     820
+    ],
+    "comic": true,
+    "images": [
+     {
+      "src": "file:///home/slomoe/projects/morning-edition/content/strips/winnie-winkle-1925-06-02-1.png",
+      "size": [
+       675,
+       789
+      ],
+      "photo": false
+     }
+    ]
+   },
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "winnie-winkle-1925-06-02-1.png"
+   ]
+  },
+  "page-18.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     84,
+     170,
+     639,
+     770
+    ],
+    "tag": null,
+    "comic": true,
+    "images": [
+     {
+      "src": "file:///home/slomoe/projects/morning-edition/content/strips/winnie-winkle-1925-06-02-2.png",
+      "size": [
+       655,
+       789
+      ],
+      "photo": false
+     }
+    ]
+   },
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "winnie-winkle-1925-06-02-2.png"
+   ]
+  },
+  "page-19.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     84,
+     170,
+     669,
+     770
+    ],
+    "tag": null,
+    "comic": true,
+    "images": [
+     {
+      "src": "file:///home/slomoe/projects/morning-edition/content/strips/winnie-winkle-1925-06-02-3.png",
+      "size": [
+       685,
+       789
+      ],
+      "photo": false
+     }
+    ]
+   },
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "winnie-winkle-1925-06-02-3.png"
+   ]
+  },
+  "page-20.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     84,
+     170,
+     652,
+     770
+    ],
+    "tag": [
+     764,
+     820
+    ],
+    "comic": true,
+    "images": [
+     {
+      "src": "file:///home/slomoe/projects/morning-edition/content/strips/winnie-winkle-1925-06-02-4.png",
+      "size": [
+       668,
+       789
+      ],
+      "photo": false
+     }
+    ]
+   },
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "winnie-winkle-1925-06-02-4.png"
+   ]
+  }
+ },
+ "layout_warnings": [],
+ "special_edition": null,
+ "weather_alerts": [
+  {
+   "event": "Dense Fog Advisory",
+   "headline": "Dense Fog Advisory issued December 30 at 8:28AM CST until December 30 at 11:00AM CST by NWS Paducah KY",
+   "severity": "Moderate",
+   "status": "Actual",
+   "messageType": "Update",
+   "onset": "2026-12-30T08:28:00-06:00",
+   "ends": "2026-12-30T11:00:00-06:00",
+   "expires": "2026-12-30T11:00:00-06:00"
+  }
+ ],
+ "extras": {}
+}

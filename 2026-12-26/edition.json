@@ -1,0 +1,3489 @@
+{
+ "date": "2026-12-26",
+ "masthead": "The Tri-State Morning Edition",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Front page",
+   "image": "page-1-221353.png",
+   "stories": [
+    {
+     "title": "Russian missiles hit Kyiv after truce ends",
+     "place": [
+      84,
+      441,
+      539,
+      566
+     ],
+     "first": 2,
+     "last": 9,
+     "more": [
+      249,
+      863,
+      374,
+      54
+     ]
+    },
+    {
+     "title": "Storms snarl holiday travel, cut power",
+     "place": [
+      1263,
+      235,
+      573,
+      772
+     ],
+     "first": 10,
+     "last": 16,
+     "more": [
+      1462,
+      867,
+      374,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Missiles strike Kyiv",
+   "image": "page-2-221353.png"
+  },
+  {
+   "n": 3,
+   "title": "Missiles strike Kyiv",
+   "image": "page-3-221353.png"
+  },
+  {
+   "n": 4,
+   "title": "Missiles strike Kyiv",
+   "image": "page-4-221353.png"
+  },
+  {
+   "n": 5,
+   "title": "Missiles strike Kyiv",
+   "image": "page-5-221353.png"
+  },
+  {
+   "n": 6,
+   "title": "Missiles strike Kyiv",
+   "image": "page-6-221353.png"
+  },
+  {
+   "n": 7,
+   "title": "Missiles strike Kyiv",
+   "image": "page-7-221353.png"
+  },
+  {
+   "n": 8,
+   "title": "Missiles strike Kyiv",
+   "image": "page-8-221353.png"
+  },
+  {
+   "n": 9,
+   "title": "Missiles strike Kyiv",
+   "image": "page-9-221353.png"
+  },
+  {
+   "n": 10,
+   "title": "Storms snarl travel",
+   "image": "page-10-221353.png"
+  },
+  {
+   "n": 11,
+   "title": "Storms snarl travel",
+   "image": "page-11-221353.png"
+  },
+  {
+   "n": 12,
+   "title": "Storms snarl travel",
+   "image": "page-12-221353.png"
+  },
+  {
+   "n": 13,
+   "title": "Storms snarl travel",
+   "image": "page-13-221353.png"
+  },
+  {
+   "n": 14,
+   "title": "Storms snarl travel",
+   "image": "page-14-221353.png"
+  },
+  {
+   "n": 15,
+   "title": "Storms snarl travel",
+   "image": "page-15-221353.png"
+  },
+  {
+   "n": 16,
+   "title": "Storms snarl travel",
+   "image": "page-16-221353.png"
+  },
+  {
+   "n": 17,
+   "title": "Daily reflection",
+   "image": "page-17-221353.png"
+  },
+  {
+   "n": 18,
+   "title": "Nation and world",
+   "image": "page-18-221353.png",
+   "stories": [
+    {
+     "title": "Pope prays for children in war zones",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 19,
+     "last": 24,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "Trump says he will sign China chip limits",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 25,
+     "last": 30,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Pope's Christmas plea",
+   "image": "page-19-221353.png"
+  },
+  {
+   "n": 20,
+   "title": "Pope's Christmas plea",
+   "image": "page-20-221353.png"
+  },
+  {
+   "n": 21,
+   "title": "Pope's Christmas plea",
+   "image": "page-21-221353.png"
+  },
+  {
+   "n": 22,
+   "title": "Pope's Christmas plea",
+   "image": "page-22-221353.png"
+  },
+  {
+   "n": 23,
+   "title": "Pope's Christmas plea",
+   "image": "page-23-221353.png"
+  },
+  {
+   "n": 24,
+   "title": "Pope's Christmas plea",
+   "image": "page-24-221353.png"
+  },
+  {
+   "n": 25,
+   "title": "Trump to sign chip bill",
+   "image": "page-25-221353.png"
+  },
+  {
+   "n": 26,
+   "title": "Trump to sign chip bill",
+   "image": "page-26-221353.png"
+  },
+  {
+   "n": 27,
+   "title": "Trump to sign chip bill",
+   "image": "page-27-221353.png"
+  },
+  {
+   "n": 28,
+   "title": "Trump to sign chip bill",
+   "image": "page-28-221353.png"
+  },
+  {
+   "n": 29,
+   "title": "Trump to sign chip bill",
+   "image": "page-29-221353.png"
+  },
+  {
+   "n": 30,
+   "title": "Trump to sign chip bill",
+   "image": "page-30-221353.png"
+  },
+  {
+   "n": 31,
+   "title": "Posey County",
+   "image": "page-31-221353.png",
+   "stories": [
+    {
+     "title": "Mount Vernon seeks county help for pool",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 32,
+     "last": 38,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "Developer plans 31 homes in Mount Vernon",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 39,
+     "last": 41,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "title": "Help sought for pool",
+   "image": "page-32-221353.png"
+  },
+  {
+   "n": 33,
+   "title": "Help sought for pool",
+   "image": "page-33-221353.png"
+  },
+  {
+   "n": 34,
+   "title": "Help sought for pool",
+   "image": "page-34-221353.png"
+  },
+  {
+   "n": 35,
+   "title": "Help sought for pool",
+   "image": "page-35-221353.png"
+  },
+  {
+   "n": 36,
+   "title": "Help sought for pool",
+   "image": "page-36-221353.png"
+  },
+  {
+   "n": 37,
+   "title": "Help sought for pool",
+   "image": "page-37-221353.png"
+  },
+  {
+   "n": 38,
+   "title": "Help sought for pool",
+   "image": "page-38-221353.png"
+  },
+  {
+   "n": 39,
+   "title": "31 homes planned",
+   "image": "page-39-221353.png"
+  },
+  {
+   "n": 40,
+   "title": "31 homes planned",
+   "image": "page-40-221353.png"
+  },
+  {
+   "n": 41,
+   "title": "31 homes planned",
+   "image": "page-41-221353.png"
+  },
+  {
+   "n": 42,
+   "title": "Posey County, continued",
+   "image": "page-42-221353.png",
+   "stories": [
+    {
+     "title": "Wildcats win Falls Cities wrestling title",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 43,
+     "last": 49,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "title": "Wildcats take title",
+   "image": "page-43-221353.png"
+  },
+  {
+   "n": 44,
+   "title": "Wildcats take title",
+   "image": "page-44-221353.png"
+  },
+  {
+   "n": 45,
+   "title": "Wildcats take title",
+   "image": "page-45-221353.png"
+  },
+  {
+   "n": 46,
+   "title": "Wildcats take title",
+   "image": "page-46-221353.png"
+  },
+  {
+   "n": 47,
+   "title": "Wildcats take title",
+   "image": "page-47-221353.png"
+  },
+  {
+   "n": 48,
+   "title": "Wildcats take title",
+   "image": "page-48-221353.png"
+  },
+  {
+   "n": 49,
+   "title": "Wildcats take title",
+   "image": "page-49-221353.png"
+  },
+  {
+   "n": 50,
+   "title": "Farm and weather",
+   "image": "page-50-221353.png"
+  },
+  {
+   "n": 51,
+   "title": "Sports",
+   "image": "page-51-221353.png",
+   "stories": [
+    {
+     "title": "Raiders fall to Broncos 31-30",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 52,
+     "last": 58,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "Martinez to coach U.S. men's soccer",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 59,
+     "last": 65,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "title": "Raiders lose by a point",
+   "image": "page-52-221353.png"
+  },
+  {
+   "n": 53,
+   "title": "Raiders lose by a point",
+   "image": "page-53-221353.png"
+  },
+  {
+   "n": 54,
+   "title": "Raiders lose by a point",
+   "image": "page-54-221353.png"
+  },
+  {
+   "n": 55,
+   "title": "Raiders lose by a point",
+   "image": "page-55-221353.png"
+  },
+  {
+   "n": 56,
+   "title": "Raiders lose by a point",
+   "image": "page-56-221353.png"
+  },
+  {
+   "n": 57,
+   "title": "Raiders lose by a point",
+   "image": "page-57-221353.png"
+  },
+  {
+   "n": 58,
+   "title": "Raiders lose by a point",
+   "image": "page-58-221353.png"
+  },
+  {
+   "n": 59,
+   "title": "Martinez takes U.S. job",
+   "image": "page-59-221353.png"
+  },
+  {
+   "n": 60,
+   "title": "Martinez takes U.S. job",
+   "image": "page-60-221353.png"
+  },
+  {
+   "n": 61,
+   "title": "Martinez takes U.S. job",
+   "image": "page-61-221353.png"
+  },
+  {
+   "n": 62,
+   "title": "Martinez takes U.S. job",
+   "image": "page-62-221353.png"
+  },
+  {
+   "n": 63,
+   "title": "Martinez takes U.S. job",
+   "image": "page-63-221353.png"
+  },
+  {
+   "n": 64,
+   "title": "Martinez takes U.S. job",
+   "image": "page-64-221353.png"
+  },
+  {
+   "n": 65,
+   "title": "Martinez takes U.S. job",
+   "image": "page-65-221353.png"
+  },
+  {
+   "n": 66,
+   "title": "History",
+   "image": "page-66-221353.png",
+   "stories": [
+    {
+     "title": "165 years ago this week",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 67,
+     "last": 71,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "On this day",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 72,
+     "last": 75,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 67,
+   "title": "165 years ago this week",
+   "image": "page-67-221353.png"
+  },
+  {
+   "n": 68,
+   "title": "165 years ago this week",
+   "image": "page-68-221353.png"
+  },
+  {
+   "n": 69,
+   "title": "165 years ago this week",
+   "image": "page-69-221353.png"
+  },
+  {
+   "n": 70,
+   "title": "165 years ago this week",
+   "image": "page-70-221353.png"
+  },
+  {
+   "n": 71,
+   "title": "165 years ago this week",
+   "image": "page-71-221353.png"
+  },
+  {
+   "n": 72,
+   "title": "On this day",
+   "image": "page-72-221353.png"
+  },
+  {
+   "n": 73,
+   "title": "On this day",
+   "image": "page-73-221353.png"
+  },
+  {
+   "n": 74,
+   "title": "On this day",
+   "image": "page-74-221353.png"
+  },
+  {
+   "n": 75,
+   "title": "On this day",
+   "image": "page-75-221353.png"
+  },
+  {
+   "n": 76,
+   "title": "History trivia",
+   "image": "page-76-221353.png",
+   "answer_image": "page-76-answer-221353.png"
+  },
+  {
+   "n": 77,
+   "title": "Picture from the past",
+   "image": "page-77-221353.png",
+   "zoom": {
+    "image": "page-77-zoom-221353.jpg",
+    "place": [
+     634,
+     82,
+     652,
+     820
+    ],
+    "tag": [
+     1314,
+     782
+    ]
+   }
+  },
+  {
+   "n": 78,
+   "title": "Front page from the past",
+   "image": "page-78-221353.png",
+   "zoom": {
+    "image": "page-78-zoom-221353.jpg",
+    "place": [
+     672,
+     82,
+     576,
+     820
+    ],
+    "tag": [
+     1276,
+     782
+    ]
+   }
+  },
+  {
+   "n": 79,
+   "title": "Old times and the outdoors",
+   "image": "page-79-221353.png",
+   "stories": [
+    {
+     "title": "This week in 1946",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 80,
+     "last": 84,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 80,
+   "title": "This week in 1946",
+   "image": "page-80-221353.png"
+  },
+  {
+   "n": 81,
+   "title": "This week in 1946",
+   "image": "page-81-221353.png"
+  },
+  {
+   "n": 82,
+   "title": "This week in 1946",
+   "image": "page-82-221353.png"
+  },
+  {
+   "n": 83,
+   "title": "This week in 1946",
+   "image": "page-83-221353.png"
+  },
+  {
+   "n": 84,
+   "title": "This week in 1946",
+   "image": "page-84-221353.png"
+  },
+  {
+   "n": 85,
+   "title": "Letter from the front",
+   "image": "page-85-221353.png"
+  },
+  {
+   "n": 86,
+   "title": "Bird of the week",
+   "image": "page-86-221353.png",
+   "zoom": {
+    "image": "page-86-zoom-221353.jpg",
+    "place": [
+     213,
+     170,
+     489,
+     350
+    ]
+   }
+  },
+  {
+   "n": 87,
+   "title": "Newsreel of the week",
+   "image": "page-87-221353.png",
+   "media": {
+    "url": "https://archive.org/download/wwf_prelude_to_war/prelude_to_war_512kb.mp4",
+    "kind": "video",
+    "title": "Why We Fight: Prelude to War",
+    "minutes": 52
+   }
+  },
+  {
+   "n": 88,
+   "title": "Radio hour",
+   "image": "page-88-221353.png",
+   "media": {
+    "url": "https://archive.org/download/GeneralAnthonyCMcAuliffe/General%20Anthony%20C%20McAuliffe%20Recounting%20the%20German%20Demand%20to%20Surrender%20Bastogne%2012%3A29%3A1944.mp3",
+    "kind": "audio",
+    "title": "McAuliffe on Bastogne",
+    "minutes": 3
+   }
+  },
+  {
+   "n": 89,
+   "title": "Saturday matinee",
+   "image": "page-89-221353.png",
+   "media": {
+    "url": "https://archive.org/download/TheStranger_0/The_Stranger.mp4",
+    "kind": "video",
+    "title": "The Stranger",
+    "minutes": 91
+   }
+  },
+  {
+   "n": 90,
+   "title": "Funnies",
+   "image": "page-90-221353.png",
+   "zoom": {
+    "image": "page-90-zoom-221353.png",
+    "place": [
+     84,
+     170,
+     752,
+     770
+    ],
+    "tag": [
+     864,
+     820
+    ]
+   }
+  },
+  {
+   "n": 91,
+   "title": "Funnies",
+   "image": "page-91-221353.png",
+   "zoom": {
+    "image": "page-91-zoom-221353.png",
+    "place": [
+     84,
+     170,
+     754,
+     770
+    ],
+    "tag": [
+     866,
+     820
+    ]
+   }
+  },
+  {
+   "n": 92,
+   "title": "Funnies",
+   "image": "page-92-221353.png",
+   "zoom": {
+    "image": "page-92-zoom-221353.png",
+    "place": [
+     84,
+     170,
+     752,
+     770
+    ],
+    "tag": [
+     864,
+     820
+    ]
+   }
+  },
+  {
+   "n": 93,
+   "title": "Funnies",
+   "image": "page-93-221353.png",
+   "zoom": {
+    "image": "page-93-zoom-221353.png",
+    "place": [
+     84,
+     170,
+     757,
+     770
+    ],
+    "tag": [
+     869,
+     820
+    ]
+   }
+  }
+ ],
+ "pdf": "edition.pdf",
+ "failed_sources": [
+  "pbs"
+ ],
+ "summaries": "written",
+ "writing": "written",
+ "articles": [
+  {
+   "headline": "Russian missiles hit Kyiv after truce ends",
+   "words": 953,
+   "note": ""
+  },
+  {
+   "headline": "Storms snarl holiday travel, cut power",
+   "words": 1014,
+   "note": ""
+  },
+  {
+   "headline": "Pope prays for children in war zones",
+   "words": 790,
+   "note": "790 words: the 4 pages that could be read in full hold about 1782 words between them; 2 other pages could not be read; 6 of 55 sentences were cut in the checks; a second pass over the sources added 5 sentences"
+  },
+  {
+   "headline": "Trump says he will sign China chip limits",
+   "words": 858,
+   "note": ""
+  },
+  {
+   "headline": "Mount Vernon seeks county help for pool",
+   "words": 801,
+   "note": ""
+  },
+  {
+   "headline": "Developer plans 31 homes in Mount Vernon",
+   "words": 429,
+   "note": ""
+  },
+  {
+   "headline": "Wildcats win Falls Cities wrestling title",
+   "words": 969,
+   "note": ""
+  },
+  {
+   "headline": "Raiders fall to Broncos 31-30",
+   "words": 1012,
+   "note": ""
+  },
+  {
+   "headline": "Martinez to coach U.S. men's soccer",
+   "words": 967,
+   "note": ""
+  },
+  {
+   "headline": "165 years ago this week",
+   "words": 558,
+   "note": ""
+  },
+  {
+   "headline": "On this day",
+   "words": 586,
+   "note": ""
+  },
+  {
+   "headline": "This week in 1946",
+   "words": 609,
+   "note": ""
+  }
+ ],
+ "measurements": {
+  "page-1.png": {
+   "stories": {
+    "front0": [
+     84,
+     441,
+     539,
+     566
+    ],
+    "front1": [
+     1263,
+     235,
+     573,
+     772
+    ]
+   },
+   "more": {
+    "front0": [
+     249,
+     863,
+     374,
+     54
+    ],
+    "front1": [
+     1462,
+     867,
+     374,
+     54
+    ]
+   },
+   "zoom": null,
+   "flow": null,
+   "h1": "90px",
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "picture-front.jpg"
+   ]
+  },
+  "page-2.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    8,
+    8
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-1.jpg"
+   ]
+  },
+  "page-3.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    8,
+    8
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-1.jpg"
+   ]
+  },
+  "page-4.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    8,
+    8
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-1.jpg"
+   ]
+  },
+  "page-5.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    8,
+    8
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-1.jpg"
+   ]
+  },
+  "page-6.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    8,
+    8
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-1.jpg"
+   ]
+  },
+  "page-7.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    8,
+    8
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-1.jpg"
+   ]
+  },
+  "page-8.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    8,
+    8
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-1.jpg"
+   ]
+  },
+  "page-9.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    8,
+    8
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-1.jpg"
+   ]
+  },
+  "page-10.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-11.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-12.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-13.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-14.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-15.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-16.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-17.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": null,
+   "p": "50px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-18.png": {
+   "stories": {
+    "nation0": [
+     84,
+     170,
+     841,
+     837
+    ],
+    "nation1": [
+     1031,
+     170,
+     805,
+     837
+    ]
+   },
+   "more": {
+    "nation0": [
+     84,
+     951,
+     393,
+     56
+    ],
+    "nation1": [
+     1031,
+     951,
+     393,
+     56
+    ]
+   },
+   "zoom": null,
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-19.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-3.jpg"
+   ]
+  },
+  "page-20.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-3.jpg"
+   ]
+  },
+  "page-21.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-3.jpg"
+   ]
+  },
+  "page-22.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-3.jpg"
+   ]
+  },
+  "page-23.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-3.jpg"
+   ]
+  },
+  "page-24.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-3.jpg"
+   ]
+  },
+  "page-25.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-26.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-27.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-28.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-29.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-30.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    6,
+    6
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-31.png": {
+   "stories": {
+    "posey0": [
+     84,
+     170,
+     841,
+     837
+    ],
+    "posey1": [
+     1031,
+     170,
+     805,
+     837
+    ]
+   },
+   "more": {
+    "posey0": [
+     84,
+     951,
+     393,
+     56
+    ],
+    "posey1": [
+     1031,
+     951,
+     393,
+     56
+    ]
+   },
+   "zoom": null,
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-32.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "county-mv-library.jpg"
+   ]
+  },
+  "page-33.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "county-mv-library.jpg"
+   ]
+  },
+  "page-34.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "county-mv-library.jpg"
+   ]
+  },
+  "page-35.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "county-mv-library.jpg"
+   ]
+  },
+  "page-36.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "county-mv-library.jpg"
+   ]
+  },
+  "page-37.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "county-mv-library.jpg"
+   ]
+  },
+  "page-38.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "county-mv-library.jpg"
+   ]
+  },
+  "page-39.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    3,
+    3
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-40.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    3,
+    3
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-41.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    3,
+    3
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-42.png": {
+   "stories": {
+    "poseymore0": [
+     84,
+     170,
+     841,
+     837
+    ]
+   },
+   "more": {
+    "poseymore0": [
+     84,
+     951,
+     393,
+     56
+    ]
+   },
+   "zoom": null,
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Historical marker",
+     "46px"
+    ]
+   ],
+   "alert": null,
+   "pictures": []
+  },
+  "page-43.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-44.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-45.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-46.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-47.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-48.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-49.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-50.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": null,
+   "p": null,
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-51.png": {
+   "stories": {
+    "sports0": [
+     84,
+     170,
+     841,
+     837
+    ],
+    "sports1": [
+     1031,
+     170,
+     805,
+     837
+    ]
+   },
+   "more": {
+    "sports0": [
+     84,
+     951,
+     393,
+     56
+    ],
+    "sports1": [
+     1031,
+     951,
+     393,
+     56
+    ]
+   },
+   "zoom": null,
+   "flow": null,
+   "h1": null,
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-52.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-8.jpg"
+   ]
+  },
+  "page-53.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-8.jpg"
+   ]
+  },
+  "page-54.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-8.jpg"
+   ]
+  },
+  "page-55.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-8.jpg"
+   ]
+  },
+  "page-56.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-8.jpg"
+   ]
+  },
+  "page-57.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-8.jpg"
+   ]
+  },
+  "page-58.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-8.jpg"
+   ]
+  },
+  "page-59.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-60.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-61.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-62.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-63.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-64.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-65.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    7,
+    7
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-66.png": {
+   "stories": {
+    "history0": [
+     84,
+     170,
+     841,
+     837
+    ],
+    "history1": [
+     1031,
+     170,
+     805,
+     837
+    ]
+   },
+   "more": {
+    "history0": [
+     84,
+     951,
+     393,
+     56
+    ],
+    "history1": [
+     1031,
+     951,
+     393,
+     56
+    ]
+   },
+   "zoom": null,
+   "flow": null,
+   "h1": null,
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-67.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-10.jpg"
+   ]
+  },
+  "page-68.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-10.jpg"
+   ]
+  },
+  "page-69.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-10.jpg"
+   ]
+  },
+  "page-70.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-10.jpg"
+   ]
+  },
+  "page-71.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-10.jpg"
+   ]
+  },
+  "page-72.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    4,
+    4
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-73.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    4,
+    4
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-74.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    4,
+    4
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-75.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    4,
+    4
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-76.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "100px",
+   "p": "52px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Yesterday’s answer",
+     "52px"
+    ]
+   ],
+   "alert": null,
+   "pictures": []
+  },
+  "page-76-answer.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "60px",
+   "p": "80px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-77.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     634,
+     82,
+     652,
+     820
+    ],
+    "tag": [
+     1314,
+     782
+    ],
+    "comic": false,
+    "images": [
+     {
+      "src": "file:///mnt/e/Work/Apps/MorningEdition/daily/2026-12-26/html/picture.jpg",
+      "size": [
+       860,
+       1080
+      ],
+      "photo": true
+     }
+    ]
+   },
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    1752,
+    820
+   ],
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "picture.jpg"
+   ]
+  },
+  "page-78.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     672,
+     82,
+     576,
+     820
+    ],
+    "tag": [
+     1276,
+     782
+    ],
+    "comic": false,
+    "images": [
+     {
+      "src": "file:///mnt/e/Work/Apps/MorningEdition/daily/2026-12-26/html/frontpage.jpg",
+      "size": [
+       1052,
+       1500
+      ],
+      "photo": false
+     }
+    ]
+   },
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    1752,
+    820
+   ],
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "frontpage.jpg"
+   ]
+  },
+  "page-79.png": {
+   "stories": {
+    "oldtimes0": [
+     84,
+     170,
+     841,
+     837
+    ]
+   },
+   "more": {
+    "oldtimes0": [
+     84,
+     951,
+     393,
+     56
+    ]
+   },
+   "zoom": null,
+   "flow": null,
+   "h1": null,
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [
+    [
+     "Health",
+     "54px"
+    ]
+   ],
+   "alert": null,
+   "pictures": []
+  },
+  "page-80.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-12.jpg"
+   ]
+  },
+  "page-81.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-12.jpg"
+   ]
+  },
+  "page-82.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-12.jpg"
+   ]
+  },
+  "page-83.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-12.jpg"
+   ]
+  },
+  "page-84.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": [
+    5,
+    5
+   ],
+   "h1": null,
+   "p": "38px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true,
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "story-12.jpg",
+    "story-12.jpg"
+   ]
+  },
+  "page-85.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": null,
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-86.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     213,
+     170,
+     489,
+     350
+    ],
+    "tag": null,
+    "comic": false,
+    "images": [
+     {
+      "src": "file:///mnt/e/Work/Apps/MorningEdition/daily/2026-12-26/html/bird.jpg",
+      "size": [
+       1920,
+       1375
+      ],
+      "photo": false
+     }
+    ]
+   },
+   "flow": null,
+   "h1": "82px",
+   "p": "44px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 1,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": [
+    748,
+    350
+   ],
+   "boxes": [
+    [
+     "Tonight’s sky",
+     "44px"
+    ]
+   ],
+   "alert": null,
+   "pictures": [
+    "bird.jpg"
+   ]
+  },
+  "page-87.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-88.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-89.png": {
+   "stories": {},
+   "more": {},
+   "zoom": null,
+   "flow": null,
+   "h1": "84px",
+   "p": "54px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": []
+  },
+  "page-90.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     84,
+     170,
+     752,
+     770
+    ],
+    "tag": [
+     864,
+     820
+    ],
+    "comic": true,
+    "images": [
+     {
+      "src": "file:///mnt/e/Work/Apps/MorningEdition/content/strips/salesman-sam-1926-06-19-1.png",
+      "size": [
+       1032,
+       1057
+      ],
+      "photo": false
+     }
+    ]
+   },
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "salesman-sam-1926-06-19-1.png"
+   ]
+  },
+  "page-91.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     84,
+     170,
+     754,
+     770
+    ],
+    "tag": [
+     866,
+     820
+    ],
+    "comic": true,
+    "images": [
+     {
+      "src": "file:///mnt/e/Work/Apps/MorningEdition/content/strips/salesman-sam-1926-06-19-2.png",
+      "size": [
+       1031,
+       1053
+      ],
+      "photo": false
+     }
+    ]
+   },
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "salesman-sam-1926-06-19-2.png"
+   ]
+  },
+  "page-92.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     84,
+     170,
+     752,
+     770
+    ],
+    "tag": [
+     864,
+     820
+    ],
+    "comic": true,
+    "images": [
+     {
+      "src": "file:///mnt/e/Work/Apps/MorningEdition/content/strips/salesman-sam-1926-06-19-3.png",
+      "size": [
+       1025,
+       1049
+      ],
+      "photo": false
+     }
+    ]
+   },
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "salesman-sam-1926-06-19-3.png"
+   ]
+  },
+  "page-93.png": {
+   "stories": {},
+   "more": {},
+   "zoom": {
+    "place": [
+     84,
+     170,
+     757,
+     770
+    ],
+    "tag": [
+     869,
+     820
+    ],
+    "comic": true,
+    "images": [
+     {
+      "src": "file:///mnt/e/Work/Apps/MorningEdition/content/strips/salesman-sam-1926-06-19-4.png",
+      "size": [
+       1027,
+       1045
+      ],
+      "photo": false
+     }
+    ]
+   },
+   "flow": null,
+   "h1": null,
+   "p": "64px",
+   "overflow": [],
+   "trimmed": 0,
+   "shrunk": 0,
+   "dropped": 0,
+   "droppedWhat": [],
+   "srcHidden": 0,
+   "imagesLoaded": [
+    true
+   ],
+   "ellipses": 0,
+   "picture": null,
+   "boxes": [],
+   "alert": null,
+   "pictures": [
+    "salesman-sam-1926-06-19-4.png"
+   ]
+  }
+ },
+ "layout_warnings": [],
+ "special_edition": null,
+ "weather_alerts": [],
+ "extras": {}
+}

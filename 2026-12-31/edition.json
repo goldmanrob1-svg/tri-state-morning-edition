@@ -1,0 +1,808 @@
+{
+ "date": "2026-12-31",
+ "masthead": "The Tri-State Morning Edition",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Front page",
+   "image": "page-1-214446.png",
+   "stories": [
+    {
+     "title": "Storm hits California, delays Rose Parade",
+     "place": [
+      84,
+      441,
+      539,
+      566
+     ],
+     "first": 2,
+     "last": 8,
+     "more": [
+      249,
+      917,
+      374,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "California winter storm",
+   "image": "page-2-214446.png"
+  },
+  {
+   "n": 3,
+   "title": "California winter storm",
+   "image": "page-3-214446.png"
+  },
+  {
+   "n": 4,
+   "title": "California winter storm",
+   "image": "page-4-214446.png"
+  },
+  {
+   "n": 5,
+   "title": "California winter storm",
+   "image": "page-5-214446.png"
+  },
+  {
+   "n": 6,
+   "title": "California winter storm",
+   "image": "page-6-214446.png"
+  },
+  {
+   "n": 7,
+   "title": "California winter storm",
+   "image": "page-7-214446.png"
+  },
+  {
+   "n": 8,
+   "title": "California winter storm",
+   "image": "page-8-214446.png"
+  },
+  {
+   "n": 9,
+   "title": "Nation and world",
+   "image": "page-9-214446.png"
+  },
+  {
+   "n": 10,
+   "title": "More news",
+   "image": "page-10-214446.png",
+   "stories": [
+    {
+     "title": "Snap agrees to up to $500m settlement",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 11,
+     "last": 15,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "Astronauts finish station pump repair",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 16,
+     "last": 21,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Snap teen settlement",
+   "image": "page-11-214446.png"
+  },
+  {
+   "n": 12,
+   "title": "Snap teen settlement",
+   "image": "page-12-214446.png"
+  },
+  {
+   "n": 13,
+   "title": "Snap teen settlement",
+   "image": "page-13-214446.png"
+  },
+  {
+   "n": 14,
+   "title": "Snap teen settlement",
+   "image": "page-14-214446.png"
+  },
+  {
+   "n": 15,
+   "title": "Snap teen settlement",
+   "image": "page-15-214446.png"
+  },
+  {
+   "n": 16,
+   "title": "Station pump repair",
+   "image": "page-16-214446.png"
+  },
+  {
+   "n": 17,
+   "title": "Station pump repair",
+   "image": "page-17-214446.png"
+  },
+  {
+   "n": 18,
+   "title": "Station pump repair",
+   "image": "page-18-214446.png"
+  },
+  {
+   "n": 19,
+   "title": "Station pump repair",
+   "image": "page-19-214446.png"
+  },
+  {
+   "n": 20,
+   "title": "Station pump repair",
+   "image": "page-20-214446.png"
+  },
+  {
+   "n": 21,
+   "title": "Station pump repair",
+   "image": "page-21-214446.png"
+  },
+  {
+   "n": 22,
+   "title": "More news, continued",
+   "image": "page-22-214446.png",
+   "stories": [
+    {
+     "title": "Judge faults paid Truth Social posts",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 23,
+     "last": 26,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "Ocmulgee Mounds becomes national park",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 27,
+     "last": 29,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "title": "Truth Social ruling",
+   "image": "page-23-214446.png"
+  },
+  {
+   "n": 24,
+   "title": "Truth Social ruling",
+   "image": "page-24-214446.png"
+  },
+  {
+   "n": 25,
+   "title": "Truth Social ruling",
+   "image": "page-25-214446.png"
+  },
+  {
+   "n": 26,
+   "title": "Truth Social ruling",
+   "image": "page-26-214446.png"
+  },
+  {
+   "n": 27,
+   "title": "Georgia gets first national park",
+   "image": "page-27-214446.png"
+  },
+  {
+   "n": 28,
+   "title": "Georgia gets first national park",
+   "image": "page-28-214446.png"
+  },
+  {
+   "n": 29,
+   "title": "Georgia gets first national park",
+   "image": "page-29-214446.png"
+  },
+  {
+   "n": 30,
+   "title": "Posey County",
+   "image": "page-30-214446.png",
+   "stories": [
+    {
+     "title": "New Harmony seeks Utility Manager",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 31,
+     "last": 31,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "title": "New Harmony utility job",
+   "image": "page-31-214446.png"
+  },
+  {
+   "n": 32,
+   "title": "Farm and weather",
+   "image": "page-32-214446.png"
+  },
+  {
+   "n": 33,
+   "title": "Sports",
+   "image": "page-33-214446.png"
+  },
+  {
+   "n": 34,
+   "title": "History",
+   "image": "page-34-214446.png",
+   "stories": [
+    {
+     "title": "Battle of Stones River begins",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 35,
+     "last": 40,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "British hold Quebec in snow",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 41,
+     "last": 45,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "title": "Battle of Stones River begins",
+   "image": "page-35-214446.png"
+  },
+  {
+   "n": 36,
+   "title": "Battle of Stones River begins",
+   "image": "page-36-214446.png"
+  },
+  {
+   "n": 37,
+   "title": "Battle of Stones River begins",
+   "image": "page-37-214446.png"
+  },
+  {
+   "n": 38,
+   "title": "Battle of Stones River begins",
+   "image": "page-38-214446.png"
+  },
+  {
+   "n": 39,
+   "title": "Battle of Stones River begins",
+   "image": "page-39-214446.png"
+  },
+  {
+   "n": 40,
+   "title": "Battle of Stones River begins",
+   "image": "page-40-214446.png"
+  },
+  {
+   "n": 41,
+   "title": "British hold Quebec in snow",
+   "image": "page-41-214446.png"
+  },
+  {
+   "n": 42,
+   "title": "British hold Quebec in snow",
+   "image": "page-42-214446.png"
+  },
+  {
+   "n": 43,
+   "title": "British hold Quebec in snow",
+   "image": "page-43-214446.png"
+  },
+  {
+   "n": 44,
+   "title": "British hold Quebec in snow",
+   "image": "page-44-214446.png"
+  },
+  {
+   "n": 45,
+   "title": "British hold Quebec in snow",
+   "image": "page-45-214446.png"
+  },
+  {
+   "n": 46,
+   "title": "History, continued",
+   "image": "page-46-214446.png",
+   "stories": [
+    {
+     "title": "Marshall Plan aid ends",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 47,
+     "last": 51,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "U.S. breaks up Bell System",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 52,
+     "last": 55,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "title": "Marshall Plan aid ends",
+   "image": "page-47-214446.png"
+  },
+  {
+   "n": 48,
+   "title": "Marshall Plan aid ends",
+   "image": "page-48-214446.png"
+  },
+  {
+   "n": 49,
+   "title": "Marshall Plan aid ends",
+   "image": "page-49-214446.png"
+  },
+  {
+   "n": 50,
+   "title": "Marshall Plan aid ends",
+   "image": "page-50-214446.png"
+  },
+  {
+   "n": 51,
+   "title": "Marshall Plan aid ends",
+   "image": "page-51-214446.png"
+  },
+  {
+   "n": 52,
+   "title": "U.S. breaks up Bell System",
+   "image": "page-52-214446.png"
+  },
+  {
+   "n": 53,
+   "title": "U.S. breaks up Bell System",
+   "image": "page-53-214446.png"
+  },
+  {
+   "n": 54,
+   "title": "U.S. breaks up Bell System",
+   "image": "page-54-214446.png"
+  },
+  {
+   "n": 55,
+   "title": "U.S. breaks up Bell System",
+   "image": "page-55-214446.png"
+  },
+  {
+   "n": 56,
+   "title": "History, continued",
+   "image": "page-56-214446.png",
+   "stories": [
+    {
+     "title": "Soviet agencies close doors",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 57,
+     "last": 62,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "Final Calvin and Hobbes runs",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 63,
+     "last": 66,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "title": "Soviet agencies close doors",
+   "image": "page-57-214446.png"
+  },
+  {
+   "n": 58,
+   "title": "Soviet agencies close doors",
+   "image": "page-58-214446.png"
+  },
+  {
+   "n": 59,
+   "title": "Soviet agencies close doors",
+   "image": "page-59-214446.png"
+  },
+  {
+   "n": 60,
+   "title": "Soviet agencies close doors",
+   "image": "page-60-214446.png"
+  },
+  {
+   "n": 61,
+   "title": "Soviet agencies close doors",
+   "image": "page-61-214446.png"
+  },
+  {
+   "n": 62,
+   "title": "Soviet agencies close doors",
+   "image": "page-62-214446.png"
+  },
+  {
+   "n": 63,
+   "title": "Final Calvin and Hobbes runs",
+   "image": "page-63-214446.png"
+  },
+  {
+   "n": 64,
+   "title": "Final Calvin and Hobbes runs",
+   "image": "page-64-214446.png"
+  },
+  {
+   "n": 65,
+   "title": "Final Calvin and Hobbes runs",
+   "image": "page-65-214446.png"
+  },
+  {
+   "n": 66,
+   "title": "Final Calvin and Hobbes runs",
+   "image": "page-66-214446.png"
+  },
+  {
+   "n": 67,
+   "title": "Old times and the outdoors",
+   "image": "page-67-214446.png",
+   "stories": [
+    {
+     "title": "This week in 1946",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 68,
+     "last": 72,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 68,
+   "title": "This week in 1946",
+   "image": "page-68-214446.png"
+  },
+  {
+   "n": 69,
+   "title": "This week in 1946",
+   "image": "page-69-214446.png"
+  },
+  {
+   "n": 70,
+   "title": "This week in 1946",
+   "image": "page-70-214446.png"
+  },
+  {
+   "n": 71,
+   "title": "This week in 1946",
+   "image": "page-71-214446.png"
+  },
+  {
+   "n": 72,
+   "title": "This week in 1946",
+   "image": "page-72-214446.png"
+  },
+  {
+   "n": 73,
+   "title": "Front page from the past",
+   "image": "page-73-214446.png",
+   "zoom": {
+    "image": "page-73-zoom-214446.jpg",
+    "place": [
+     637,
+     82,
+     646,
+     820
+    ],
+    "tag": [
+     1311,
+     782
+    ]
+   }
+  },
+  {
+   "n": 74,
+   "title": "Picture from the past",
+   "image": "page-74-214446.png",
+   "zoom": {
+    "image": "page-74-zoom-214446.jpg",
+    "place": [
+     634,
+     82,
+     652,
+     820
+    ],
+    "tag": [
+     1314,
+     782
+    ]
+   }
+  },
+  {
+   "n": 75,
+   "title": "Letter from the front",
+   "image": "page-75-214446.png"
+  },
+  {
+   "n": 76,
+   "title": "History trivia",
+   "image": "page-76-214446.png",
+   "answer_image": "page-76-answer-214446.png"
+  },
+  {
+   "n": 77,
+   "title": "Daily reflection",
+   "image": "page-77-214446.png"
+  },
+  {
+   "n": 78,
+   "title": "Bird of the week",
+   "image": "page-78-214446.png",
+   "zoom": {
+    "image": "page-78-zoom-214446.jpg",
+    "place": [
+     214,
+     170,
+     487,
+     350
+    ]
+   }
+  },
+  {
+   "n": 79,
+   "title": "Newsreel of the week",
+   "image": "page-79-214446.png",
+   "media": {
+    "url": "https://archive.org/download/the_battle_of_midway/the_battle_of_midway.mp4",
+    "kind": "video",
+    "title": "The Battle of Midway",
+    "minutes": 18
+   }
+  },
+  {
+   "n": 80,
+   "title": "Radio hour",
+   "image": "page-80-214446.png",
+   "media": {
+    "url": "https://archive.org/download/FranklinDRooseveltsPrayer/Franklin%20D.%20Roosevelt%2527s%20Prayer%20for%20the%20Success%20of%20the%20Normandy%20Invasion%20and%20for%20Eventual%20World%20Peace%2C%2006%3A06%3A1944.mp3",
+    "kind": "audio",
+    "title": "Roosevelt's D-Day prayer",
+    "minutes": 7
+   }
+  },
+  {
+   "n": 81,
+   "title": "Funnies",
+   "image": "page-81-214446.png",
+   "zoom": {
+    "image": "page-81-zoom-214446.png",
+    "place": [
+     84,
+     381,
+     740,
+     348
+    ]
+   }
+  },
+  {
+   "n": 82,
+   "title": "Funnies",
+   "image": "page-82-214446.png",
+   "zoom": {
+    "image": "page-82-zoom-214446.png",
+    "place": [
+     85,
+     349,
+     878,
+     413
+    ]
+   }
+  }
+ ],
+ "pdf": null,
+ "failed_sources": [
+  "pbs",
+  "year1861"
+ ],
+ "summaries": "written",
+ "writing": "written, 11 dropped by the guard",
+ "articles": [
+  {
+   "headline": "Storm hits California, delays Rose Parade",
+   "words": 921,
+   "note": ""
+  },
+  {
+   "headline": "Snap agrees to up to $500m settlement",
+   "words": 663,
+   "note": "663 words: the 2 pages that could be read in full hold about 975 words between them; 3 other pages could not be read; 3 of 32 sentences were cut in the checks; a second pass over the sources added 2 sentences"
+  },
+  {
+   "headline": "Astronauts finish station pump repair",
+   "words": 817,
+   "note": ""
+  },
+  {
+   "headline": "Judge faults paid Truth Social posts",
+   "words": 582,
+   "note": "582 words: the one page that could be read in full holds about 767 words; 1 other page could not be read; 4 of 38 sentences were cut in the checks; a second pass over the sources added 1 sentence"
+  },
+  {
+   "headline": "Ocmulgee Mounds becomes national park",
+   "words": 320,
+   "note": "320 words: the 2 pages that could be read in full hold about 1488 words between them; 1 other page could not be read; 1 of 19 sentences were cut in the checks; a second pass over the sources added 1 sentence"
+  },
+  {
+   "headline": "New Harmony seeks Utility Manager",
+   "words": 115,
+   "note": ""
+  },
+  {
+   "headline": "Battle of Stones River begins",
+   "words": 725,
+   "note": ""
+  },
+  {
+   "headline": "British hold Quebec in snow",
+   "words": 664,
+   "note": ""
+  },
+  {
+   "headline": "Marshall Plan aid ends",
+   "words": 595,
+   "note": ""
+  },
+  {
+   "headline": "U.S. breaks up Bell System",
+   "words": 577,
+   "note": ""
+  },
+  {
+   "headline": "Soviet agencies close doors",
+   "words": 750,
+   "note": ""
+  },
+  {
+   "headline": "Final Calvin and Hobbes runs",
+   "words": 521,
+   "note": ""
+  },
+  {
+   "headline": "This week in 1946",
+   "words": 580,
+   "note": ""
+  }
+ ],
+ "layout_warnings": [],
+ "special_edition": null,
+ "weather_alerts": [
+  {
+   "event": "Dense Fog Advisory",
+   "headline": "Dense Fog Advisory issued December 30 at 6:03PM CST until December 31 at 9:00AM CST by NWS Paducah KY",
+   "severity": "Moderate",
+   "status": "Actual",
+   "messageType": "Alert",
+   "onset": "2026-12-30T18:03:00-06:00",
+   "ends": "2026-12-31T09:00:00-06:00",
+   "expires": "2026-12-31T09:00:00-06:00"
+  }
+ ],
+ "extras": {}
+}

@@ -1,0 +1,908 @@
+{
+ "date": "2027-01-01",
+ "masthead": "The Tri-State Morning Edition",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Front page",
+   "image": "page-1.png",
+   "stories": [
+    {
+     "title": "Russia and Ukraine begin New Year truce",
+     "place": [
+      84,
+      441,
+      539,
+      566
+     ],
+     "first": 2,
+     "last": 8,
+     "more": [
+      249,
+      741,
+      374,
+      54
+     ]
+    },
+    {
+     "title": "U.S. raises Canada car tariffs to 35%",
+     "place": [
+      1263,
+      235,
+      573,
+      772
+     ],
+     "first": 9,
+     "last": 11,
+     "more": [
+      1462,
+      907,
+      374,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "New Year truce begins",
+   "image": "page-2.png"
+  },
+  {
+   "n": 3,
+   "title": "New Year truce begins",
+   "image": "page-3.png"
+  },
+  {
+   "n": 4,
+   "title": "New Year truce begins",
+   "image": "page-4.png"
+  },
+  {
+   "n": 5,
+   "title": "New Year truce begins",
+   "image": "page-5.png"
+  },
+  {
+   "n": 6,
+   "title": "New Year truce begins",
+   "image": "page-6.png"
+  },
+  {
+   "n": 7,
+   "title": "New Year truce begins",
+   "image": "page-7.png"
+  },
+  {
+   "n": 8,
+   "title": "New Year truce begins",
+   "image": "page-8.png"
+  },
+  {
+   "n": 9,
+   "title": "Canada car tariffs rise",
+   "image": "page-9.png"
+  },
+  {
+   "n": 10,
+   "title": "Canada car tariffs rise",
+   "image": "page-10.png"
+  },
+  {
+   "n": 11,
+   "title": "Canada car tariffs rise",
+   "image": "page-11.png"
+  },
+  {
+   "n": 12,
+   "title": "Nation and world",
+   "image": "page-12.png",
+   "stories": [
+    {
+     "title": "Avalanche kills at least 65 in Kashmir",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 13,
+     "last": 18,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "J&J moves ahead on talc settlement",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 19,
+     "last": 20,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Kashmir avalanche",
+   "image": "page-13.png"
+  },
+  {
+   "n": 14,
+   "title": "Kashmir avalanche",
+   "image": "page-14.png"
+  },
+  {
+   "n": 15,
+   "title": "Kashmir avalanche",
+   "image": "page-15.png"
+  },
+  {
+   "n": 16,
+   "title": "Kashmir avalanche",
+   "image": "page-16.png"
+  },
+  {
+   "n": 17,
+   "title": "Kashmir avalanche",
+   "image": "page-17.png"
+  },
+  {
+   "n": 18,
+   "title": "Kashmir avalanche",
+   "image": "page-18.png"
+  },
+  {
+   "n": 19,
+   "title": "J&J talc settlement",
+   "image": "page-19.png"
+  },
+  {
+   "n": 20,
+   "title": "J&J talc settlement",
+   "image": "page-20.png"
+  },
+  {
+   "n": 21,
+   "title": "More news",
+   "image": "page-21.png"
+  },
+  {
+   "n": 22,
+   "title": "More news, continued",
+   "image": "page-22.png"
+  },
+  {
+   "n": 23,
+   "title": "Posey County",
+   "image": "page-23.png"
+  },
+  {
+   "n": 24,
+   "title": "Farm and weather",
+   "image": "page-24.png"
+  },
+  {
+   "n": 25,
+   "title": "Sports",
+   "image": "page-25.png",
+   "stories": [
+    {
+     "title": "College bowl games set for day",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 26,
+     "last": 32,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "title": "Playoff bowls set",
+   "image": "page-26.png"
+  },
+  {
+   "n": 27,
+   "title": "Playoff bowls set",
+   "image": "page-27.png"
+  },
+  {
+   "n": 28,
+   "title": "Playoff bowls set",
+   "image": "page-28.png"
+  },
+  {
+   "n": 29,
+   "title": "Playoff bowls set",
+   "image": "page-29.png"
+  },
+  {
+   "n": 30,
+   "title": "Playoff bowls set",
+   "image": "page-30.png"
+  },
+  {
+   "n": 31,
+   "title": "Playoff bowls set",
+   "image": "page-31.png"
+  },
+  {
+   "n": 32,
+   "title": "Playoff bowls set",
+   "image": "page-32.png"
+  },
+  {
+   "n": 33,
+   "title": "History",
+   "image": "page-33.png",
+   "stories": [
+    {
+     "title": "Emancipation Proclamation starts",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 34,
+     "last": 38,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "Ellis Island opens to arrivals",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 39,
+     "last": 44,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "title": "Emancipation Proclamation starts",
+   "image": "page-34.png"
+  },
+  {
+   "n": 35,
+   "title": "Emancipation Proclamation starts",
+   "image": "page-35.png"
+  },
+  {
+   "n": 36,
+   "title": "Emancipation Proclamation starts",
+   "image": "page-36.png"
+  },
+  {
+   "n": 37,
+   "title": "Emancipation Proclamation starts",
+   "image": "page-37.png"
+  },
+  {
+   "n": 38,
+   "title": "Emancipation Proclamation starts",
+   "image": "page-38.png"
+  },
+  {
+   "n": 39,
+   "title": "Ellis Island opens to arrivals",
+   "image": "page-39.png"
+  },
+  {
+   "n": 40,
+   "title": "Ellis Island opens to arrivals",
+   "image": "page-40.png"
+  },
+  {
+   "n": 41,
+   "title": "Ellis Island opens to arrivals",
+   "image": "page-41.png"
+  },
+  {
+   "n": 42,
+   "title": "Ellis Island opens to arrivals",
+   "image": "page-42.png"
+  },
+  {
+   "n": 43,
+   "title": "Ellis Island opens to arrivals",
+   "image": "page-43.png"
+  },
+  {
+   "n": 44,
+   "title": "Ellis Island opens to arrivals",
+   "image": "page-44.png"
+  },
+  {
+   "n": 45,
+   "title": "History, continued",
+   "image": "page-45.png",
+   "stories": [
+    {
+     "title": "Washington raises first flag",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 46,
+     "last": 51,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "First Rose Bowl played",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 52,
+     "last": 55,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "title": "Washington raises first flag",
+   "image": "page-46.png"
+  },
+  {
+   "n": 47,
+   "title": "Washington raises first flag",
+   "image": "page-47.png"
+  },
+  {
+   "n": 48,
+   "title": "Washington raises first flag",
+   "image": "page-48.png"
+  },
+  {
+   "n": 49,
+   "title": "Washington raises first flag",
+   "image": "page-49.png"
+  },
+  {
+   "n": 50,
+   "title": "Washington raises first flag",
+   "image": "page-50.png"
+  },
+  {
+   "n": 51,
+   "title": "Washington raises first flag",
+   "image": "page-51.png"
+  },
+  {
+   "n": 52,
+   "title": "First Rose Bowl played",
+   "image": "page-52.png"
+  },
+  {
+   "n": 53,
+   "title": "First Rose Bowl played",
+   "image": "page-53.png"
+  },
+  {
+   "n": 54,
+   "title": "First Rose Bowl played",
+   "image": "page-54.png"
+  },
+  {
+   "n": 55,
+   "title": "First Rose Bowl played",
+   "image": "page-55.png"
+  },
+  {
+   "n": 56,
+   "title": "History, continued",
+   "image": "page-56.png",
+   "stories": [
+    {
+     "title": "Alcatraz becomes federal prison",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 57,
+     "last": 61,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "Luftwaffe launches air attack",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 62,
+     "last": 67,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "title": "Alcatraz becomes federal prison",
+   "image": "page-57.png"
+  },
+  {
+   "n": 58,
+   "title": "Alcatraz becomes federal prison",
+   "image": "page-58.png"
+  },
+  {
+   "n": 59,
+   "title": "Alcatraz becomes federal prison",
+   "image": "page-59.png"
+  },
+  {
+   "n": 60,
+   "title": "Alcatraz becomes federal prison",
+   "image": "page-60.png"
+  },
+  {
+   "n": 61,
+   "title": "Alcatraz becomes federal prison",
+   "image": "page-61.png"
+  },
+  {
+   "n": 62,
+   "title": "Luftwaffe launches air attack",
+   "image": "page-62.png"
+  },
+  {
+   "n": 63,
+   "title": "Luftwaffe launches air attack",
+   "image": "page-63.png"
+  },
+  {
+   "n": 64,
+   "title": "Luftwaffe launches air attack",
+   "image": "page-64.png"
+  },
+  {
+   "n": 65,
+   "title": "Luftwaffe launches air attack",
+   "image": "page-65.png"
+  },
+  {
+   "n": 66,
+   "title": "Luftwaffe launches air attack",
+   "image": "page-66.png"
+  },
+  {
+   "n": 67,
+   "title": "Luftwaffe launches air attack",
+   "image": "page-67.png"
+  },
+  {
+   "n": 68,
+   "title": "History, continued",
+   "image": "page-68.png",
+   "stories": [
+    {
+     "title": "First scheduled airline flies",
+     "place": [
+      84,
+      170,
+      841,
+      837
+     ],
+     "first": 69,
+     "last": 71,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    },
+    {
+     "title": "Amazing Grace hymn debuts",
+     "place": [
+      1031,
+      170,
+      805,
+      837
+     ],
+     "first": 72,
+     "last": 75,
+     "more": [
+      1031,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 69,
+   "title": "First scheduled airline flies",
+   "image": "page-69.png"
+  },
+  {
+   "n": 70,
+   "title": "First scheduled airline flies",
+   "image": "page-70.png"
+  },
+  {
+   "n": 71,
+   "title": "First scheduled airline flies",
+   "image": "page-71.png"
+  },
+  {
+   "n": 72,
+   "title": "Amazing Grace hymn debuts",
+   "image": "page-72.png"
+  },
+  {
+   "n": 73,
+   "title": "Amazing Grace hymn debuts",
+   "image": "page-73.png"
+  },
+  {
+   "n": 74,
+   "title": "Amazing Grace hymn debuts",
+   "image": "page-74.png"
+  },
+  {
+   "n": 75,
+   "title": "Amazing Grace hymn debuts",
+   "image": "page-75.png"
+  },
+  {
+   "n": 76,
+   "title": "History, continued",
+   "image": "page-76.png",
+   "stories": [
+    {
+     "title": "165 years ago today",
+     "place": [
+      84,
+      170,
+      1752,
+      837
+     ],
+     "first": 77,
+     "last": 81,
+     "more": [
+      84,
+      951,
+      393,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "n": 77,
+   "title": "165 years ago today",
+   "image": "page-77.png"
+  },
+  {
+   "n": 78,
+   "title": "165 years ago today",
+   "image": "page-78.png"
+  },
+  {
+   "n": 79,
+   "title": "165 years ago today",
+   "image": "page-79.png"
+  },
+  {
+   "n": 80,
+   "title": "165 years ago today",
+   "image": "page-80.png"
+  },
+  {
+   "n": 81,
+   "title": "165 years ago today",
+   "image": "page-81.png"
+  },
+  {
+   "n": 82,
+   "title": "Old times and the outdoors",
+   "image": "page-82.png"
+  },
+  {
+   "n": 83,
+   "title": "Front page from the past",
+   "image": "page-83.png",
+   "zoom": {
+    "image": "page-83-zoom.jpg",
+    "place": [
+     685,
+     82,
+     550,
+     820
+    ],
+    "tag": [
+     1263,
+     782
+    ]
+   }
+  },
+  {
+   "n": 84,
+   "title": "Picture from the past",
+   "image": "page-84.png",
+   "zoom": {
+    "image": "page-84-zoom.jpg",
+    "place": [
+     550,
+     82,
+     820,
+     820
+    ],
+    "tag": [
+     1398,
+     782
+    ]
+   }
+  },
+  {
+   "n": 85,
+   "title": "History trivia",
+   "image": "page-85.png",
+   "answer_image": "page-85-answer.png"
+  },
+  {
+   "n": 86,
+   "title": "Daily reflection",
+   "image": "page-86.png"
+  },
+  {
+   "n": 87,
+   "title": "Bird of the week",
+   "image": "page-87.png",
+   "zoom": {
+    "image": "page-87-zoom.jpg",
+    "place": [
+     214,
+     170,
+     487,
+     350
+    ]
+   }
+  },
+  {
+   "n": 88,
+   "title": "Newsreel of the week",
+   "image": "page-88.png",
+   "media": {
+    "url": "https://archive.org/download/the_battle_of_midway/the_battle_of_midway.mp4",
+    "kind": "video",
+    "title": "The Battle of Midway",
+    "minutes": 18
+   }
+  },
+  {
+   "n": 89,
+   "title": "Radio hour",
+   "image": "page-89.png",
+   "media": {
+    "url": "https://archive.org/download/FranklinDRooseveltsPrayer/Franklin%20D.%20Roosevelt%2527s%20Prayer%20for%20the%20Success%20of%20the%20Normandy%20Invasion%20and%20for%20Eventual%20World%20Peace%2C%2006%3A06%3A1944.mp3",
+    "kind": "audio",
+    "title": "Roosevelt's D-Day prayer",
+    "minutes": 7
+   }
+  },
+  {
+   "n": 90,
+   "title": "Funnies",
+   "image": "page-90.png",
+   "zoom": {
+    "image": "page-90-zoom.png",
+    "place": [
+     84,
+     170,
+     668,
+     770
+    ],
+    "tag": [
+     780,
+     820
+    ]
+   }
+  },
+  {
+   "n": 91,
+   "title": "Funnies",
+   "image": "page-91.png",
+   "zoom": {
+    "image": "page-91-zoom.png",
+    "place": [
+     84,
+     170,
+     733,
+     770
+    ],
+    "tag": [
+     845,
+     820
+    ]
+   }
+  },
+  {
+   "n": 92,
+   "title": "Funnies",
+   "image": "page-92.png",
+   "zoom": {
+    "image": "page-92-zoom.png",
+    "place": [
+     84,
+     170,
+     655,
+     770
+    ],
+    "tag": [
+     767,
+     820
+    ]
+   }
+  },
+  {
+   "n": 93,
+   "title": "Funnies",
+   "image": "page-93.png",
+   "zoom": {
+    "image": "page-93-zoom.png",
+    "place": [
+     84,
+     170,
+     649,
+     770
+    ],
+    "tag": [
+     761,
+     820
+    ]
+   }
+  }
+ ],
+ "pdf": null,
+ "failed_sources": [
+  "pbs",
+  "picture"
+ ],
+ "summaries": "written",
+ "writing": "written, 6 dropped by the guard",
+ "articles": [
+  {
+   "headline": "Russia and Ukraine begin New Year truce",
+   "words": 929,
+   "note": ""
+  },
+  {
+   "headline": "U.S. raises Canada car tariffs to 35%",
+   "words": 367,
+   "note": "367 words: the 2 pages that could be read in full hold about 2158 words between them; 4 other pages could not be read; 4 of 21 sentences were cut in the checks; a second pass found nothing more in the sources to add"
+  },
+  {
+   "headline": "Avalanche kills at least 65 in Kashmir",
+   "words": 772,
+   "note": "772 words: 11 of 48 sentences were cut in the checks; a second pass over the sources added 4 sentences"
+  },
+  {
+   "headline": "J&J moves ahead on talc settlement",
+   "words": 257,
+   "note": "257 words: the 2 pages that could be read in full hold about 653 words between them; 3 other pages could not be read; 1 of 13 sentences were cut in the checks; a second pass found nothing more in the sources to add"
+  },
+  {
+   "headline": "College bowl games set for day",
+   "words": 914,
+   "note": ""
+  },
+  {
+   "headline": "Emancipation Proclamation starts",
+   "words": 603,
+   "note": ""
+  },
+  {
+   "headline": "Ellis Island opens to arrivals",
+   "words": 830,
+   "note": ""
+  },
+  {
+   "headline": "Washington raises first flag",
+   "words": 782,
+   "note": ""
+  },
+  {
+   "headline": "First Rose Bowl played",
+   "words": 584,
+   "note": ""
+  },
+  {
+   "headline": "Alcatraz becomes federal prison",
+   "words": 653,
+   "note": ""
+  },
+  {
+   "headline": "Luftwaffe launches air attack",
+   "words": 729,
+   "note": ""
+  },
+  {
+   "headline": "First scheduled airline flies",
+   "words": 423,
+   "note": "423 words: the 2 pages that could be read in full hold about 2035 words between them; a second pass found nothing more in the sources to add"
+  },
+  {
+   "headline": "Amazing Grace hymn debuts",
+   "words": 547,
+   "note": ""
+  },
+  {
+   "headline": "165 years ago today",
+   "words": 588,
+   "note": ""
+  }
+ ],
+ "layout_warnings": [],
+ "special_edition": null,
+ "weather_alerts": [],
+ "extras": {}
+}
